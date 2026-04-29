@@ -1,0 +1,44 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+.header1{
+  background-color: rgb(32, 32, 15);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  padding: 10px 30px;
+}
+.header1 i{
+  color: rgb(88, 88, 33);
+  font-weight: bold;
+}
+.header2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  width: 100%;
+  padding: 0px 50px;
+}
+.header2 .menus ul{
+  display: flex;
+  padding: 0px 10px;
+  margin-right: 40px;
+  list-style: none;
+}
+.header2 .menus ul li a{ 
+  list-style: none;
+  padding: 0px 10px;
+  padding-left: 20px;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+.header2 .menus ul li a:hover{
+  color:  rgb(88, 88, 33);
+  font-weight: bold;
+}
+
+
+

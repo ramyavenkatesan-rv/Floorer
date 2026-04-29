@@ -1,0 +1,86 @@
+.bg-imgage{
+  background-image: url("../../Assets/slider-image.jpg");
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.serv-hero .card h1{
+  font-weight: 400;
+  font-size: 48px;
+  color: #fff;
+  padding: 20px;
+}
+.serv-hero .card ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+.serv-hero .card ul li a{ 
+  list-style: none;
+  padding: 0px 10px;
+  padding-left: 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.services{
+background-color: #fff;
+padding:80px 0;
+text-align:center;
+}
+
+.title{
+letter-spacing:6px;
+font-size:32px;
+margin-bottom:60px;
+color:#333;
+}
+
+.services-container{
+width:85%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:60px;
+}
+
+.service-card{
+text-align:left;
+}
+
+.icon-box{
+width:80px;
+height:80px;
+background:#b89674;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+color:white;
+margin-bottom:20px;
+}
+
+.service-card h3{
+letter-spacing:3px;
+font-size:20px;
+margin-bottom:15px;
+color:#333;
+}
+
+.service-card p{
+color:#666;
+line-height:1.6;
+margin-bottom:15px;
+}
+
+.service-card a{
+font-size:13px;
+letter-spacing:2px;
+text-decoration:underline;
+color:#333;
+}

@@ -1,0 +1,112 @@
+.bg-imgage{
+  background-image: url("../../Assets/slider-image.jpg");
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cont-hero .card h1{
+  font-weight: 400;
+  font-size: 48px;
+  color: #fff;
+  padding: 20px;
+}
+.cont-hero .card ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+.cont-hero .card ul li a{ 
+  list-style: none;
+  padding: 0px 10px;
+  padding-left: 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+}
+.contform .contact-cont{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 800px;
+  margin-top: 30px;
+}
+.contform .contact-cont .cont2{
+  border: 1px solid;
+  border-color: transparent;
+  padding: 30px;
+  margin: 20px;
+  width: 650px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  margin-left: 120px;
+}
+.contform .contact-cont .cont2 h2{
+  font-size: 35px;
+  font-weight: 300;
+  padding: 10px;
+}
+.contform .contact-cont .cont2 p{
+  color: gray;
+  padding: 10px;
+}
+.contform .contact-cont .cont2 label{
+  font-size: 18px;
+  padding: 5px;
+}
+.contform .contact-cont .cont2 input{
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  align-items: center;
+  border-color: gray;
+}
+.contform .contact-cont .cont2 textarea{
+  height: 130px;
+  border-radius: 5px;
+}
+.contform .contact-cont .cont2 button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.contform .contact-cont .cont1{
+  padding: 20px;
+  height: 85%;
+}
+.contform .contact-cont .cont1 h2{
+  font-weight: 300;
+  font-size: 30PX;
+  padding: 10px;
+}
+.contform .contact-cont .cont1 .p{
+  padding: 10px;
+  margin-bottom: 40px;
+  color: rgb(92, 91, 91);
+}
+.contform .contact-cont .cont1 .para{
+  margin-bottom: 40px;
+}
+.contform .contact-cont .cont1 .para p{
+  padding: 5px 10px;
+  font-size: 18px;
+  font-weight: 300;
+  color: rgb(92, 91, 91);
+}
+.contform .contact-cont .cont1 .icon i{
+  position: relative;
+  top: 10px;
+  padding: 5px 10px;
+  color: rgb(92, 91, 91);
+}

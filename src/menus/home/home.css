@@ -1,0 +1,336 @@
+.bg-img{
+  background-image: url("../../Assets/slider-image.jpg");
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero .bg-img .card{
+  background-color: rgba(66, 64, 64, 0.7);
+  padding: 60px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 600px;
+  padding: 70px;
+  border: 3px solid #c9a47a;
+  box-shadow: 0 0 10px rgb(66, 64, 64);
+}
+.hero .card h1{
+  font-size: 50px;
+  letter-spacing: 3px;
+}
+.hero .card p{
+  margin-top: 20px;
+  font-size: 18px;
+}
+.hero .card button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.hero2{
+  padding: 20px;
+  margin-bottom: 40px;
+}
+.hero2 .card img{
+  height: 400px;
+  width: 320px;
+  border-radius: 20px;
+  padding: 20px;
+}
+.hero2 .cards{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+.hero2 .card h3{
+  margin-left: 30px;
+  font-weight: 400;
+  margin-top: -10px;
+}
+.hero2 .cont{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero2 h1{
+  font-weight: 400;
+}
+.hero2 button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.about{
+  padding: 80px 10%;
+  background-color: rgb(241, 245, 247);
+  margin-bottom: 50px;
+}
+.about .abt-container{
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.about .left{
+  position: relative;
+  width: 50%;
+}
+.about .left img{
+  width: 100%;
+  border-radius: 10px;
+}
+.about .right{
+  width: 50%;
+}
+.about .right h2{
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+.about .right p{
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.about .right button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.review{
+  padding: 80px 10%;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.review h2{
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin-bottom: 50px;
+}
+.review .container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+}
+.review .card{
+  background-color: #fff;
+  border: 1px solid #ded8d8;
+  padding: 50px;
+  margin-left: -10px;
+  border-radius: 30px;
+  height: 300px;
+  width: 300px;
+}
+.review .card p{
+  margin: 20px 0;
+  color: #666;
+}
+.review .star{
+  color: #d89c5a;
+}
+.slider{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 80px;
+}
+.slider .bg-img1{
+  background-image: url("../../Assets/service1.jpg");
+  height: 600px;
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider .bg-img2{
+  background-image: url("../../Assets/service2.jpg");
+  height: 600px;
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider .bg-img1 .card{
+  background-color: rgba(48, 46, 46, 0.7);
+  padding: 60px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 450px;
+  padding: 70px;
+  border: 3px solid #c9a47a;
+  box-shadow: 0 0 10px rgb(66, 64, 64);
+}
+.slider .bg-img2 .card{
+  background-color: rgba(48, 46, 46, 0.7);
+  padding: 60px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 400px;
+  padding: 70px;
+  border: 3px solid #c9a47a;
+  box-shadow: 0 0 10px rgb(66, 64, 64);
+}
+.slider .card h1{
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+.slider .card p{
+  margin-top: 15px;
+  font-size: 15px;
+}
+.slider .card button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.gallary{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+.gallary h2{
+  font-size: 35px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin-bottom: 50px;
+}
+.gallary .img-card img{
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin: 20px;
+}
+.gallary button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.form{
+  background-color: #eae5e5ef;
+  padding: 80px 10%;
+  text-align: center;
+  margin-top: 50px;
+}
+.form h1{
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.form p{
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.form-cont .top input{
+  width: 540px;
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.form-cont .intrest{
+  width: 1100px;
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.form-cont .mid input,select{
+  width: 355px;
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.form-cont .last input{
+  width: 540px;
+  margin: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.form-cont textarea{
+  width: 1100px;
+  height: 200px;
+  padding: 20px;
+  font-size: 14px;
+  border-color: #ccc8c8;
+  border-radius: 5px;
+}
+.form .options{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 30px;
+  text-align: left;
+  margin: 20px;
+  margin-left: 70px;
+
+}
+.form .options label{
+  font-size: 16px;
+  color: #555;
+}
+.form button{
+  color: #fff;
+  font-weight: 500;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background-color: #c9a47a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}

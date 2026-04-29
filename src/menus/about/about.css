@@ -1,0 +1,83 @@
+.bg-imgage{
+  background-image: url("../../Assets/slider-image.jpg");
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.abt-hero .card h1{
+  font-weight: 400;
+  font-size: 48px;
+  color: #fff;
+  padding: 20px;
+}
+.abt-hero .card ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+.abt-hero .card ul li a{ 
+  list-style: none;
+  padding: 0px 10px;
+  padding-left: 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+}
+.cont1{
+    background-color: #fff;
+    padding:80px 0;
+    margin-top: 60px;
+}
+
+.cont1-content{
+    width:85%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:80px;
+}
+
+.image img{
+    width:100%;
+    max-width:650px;
+    height:auto;
+    display:block;
+}
+
+.content{
+    max-width:500px;
+}
+
+.content h2{
+    font-size:42px;
+    letter-spacing:4px;
+    font-weight:300;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.content p{
+    font-size:17px;
+    line-height:1.8;
+    color:#6b6b6b;
+}
+
+.cont2{
+    background-color: #fff;
+    padding:80px 0;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+
+.cont2-content{
+    width:85%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:80px;
+}
+
